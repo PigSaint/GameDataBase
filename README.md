@@ -139,7 +139,7 @@ Behavior summary:
 </details>
 
 <details>
-<summary><strong>#players</strong> - Players</summary>
+<summary><strong>#players</strong> - Human players</summary>
 
 | Subcategory | Description |
 |-------------|-------------|
@@ -176,14 +176,14 @@ Behavior summary:
 | `:parlor` | Classic analogic arcade games | `>pinball`<br>`>jackpot`<br>`>pachinko`<br>`>darts`<br>`>bowling`<br>`>billiards`<br>`>mogurataiji`<br>`>kiddieride`<br>`>mechanical` | Pinball<br>Jackpot<br>Pachinko<br>Darts<br>Bowling<br>Billiards<br>Whac-A-Mole<br>Kiddie ride<br>Mechanical |
 | `:quiz` | Quiz |  |  |
 | `:racing` | Racing | `>combat` | Combat racing |
-| `:rpg` | Role-Playing Game | `>a`<br>`>j`<br>`>s`<br>`>dungeoncrawler`<br>`>mmo` | ARPG / Action RPG<br>JRPG<br>SRPG / Tactics RPG<br>Dungeon crawler<br>MMO / Massively Multiplayer Online |
+| `:rpg` | Role-Playing Game | `>a`<br>`>j`<br>`>s`<br>`>dungeoncrawler`<br>`>roguelike`<br>`>mmo` | ARPG / Action RPG<br>JRPG<br>SRPG / Tactics RPG<br>Dungeon crawler<br>Roguelike<br>MMO / Massively Multiplayer Online |
 | `:rhythm` | Rhythm | `>karaoke`<br>`>dance` | Karaoke<br>Dance |
 | `:shmup` | Shoot'em up | `>h`<br>`>v`<br>`>i`<br>`>danmaku` | Horizontal<br>Vertical<br>Isometric<br>Bullet hell |
 | `:shooting` | Aim-based shooting games | `>gallery`<br>`>rail`<br>`>fps`<br>`>tps` | Shooting gallery<br>Rail shooter<br>FPS / First person Shooter<br>TPS / Third person shooter |
 | `:puzzle` | Puzzle | `>drop`<br>`>mind` | Drop pieces puzzle<br>Mind game |
 | `:sim` | Simulation | `>strategy`<br>`>cardgame`<br>`>flight`<br>`>train`<br>`>date`<br>`>otome`<br>`>management`<br>`>life`<br>`>farm`<br>`>pet`<br>`>fishing`<br>`>driving`<br>`>god`<br>`>derby`<br>`>building`<br>`>cooking` | Strategy<br>Card game<br>Flight simulator<br>Train simulator<br>Date simulator<br>Otome game / 乙女ゲーム<br>Management<br>Life simulator<br>Farm simulator<br>Pet simulator<br>Fishing<br>Non-competition driving<br>God simulator<br>Derby horse ride<br>Building<br>Cooking |
 | `:sports` | Sports | `>soccer`<br>`>basketball`<br>`>baseball`<br>`>volleyball`<br>`>rugby`<br>`>football`<br>`>dodgeball`<br>`>hockey`<br>`>skiing`<br>`>skateboarding`<br>`>snowboarding`<br>`>tennis`<br>`>pingpong`<br>`>paddle`<br>`>squash`<br>`>badminton`<br>`>flyingdisc`<br>`>cycling`<br>`>formula1`<br>`>rally`<br>`>nascar`<br>`>motogp`<br>`>motocross`<br>`>karting`<br>`>jetski`<br>`>golf`<br>`>cricket`<br>`>boxing`<br>`>kickboxing`<br>`>wrestling`<br>`>sumo`<br>`>karate`<br>`>judo`<br>`>kendo`<br>`>taekwondo`<br>`>mma`<br>`>decathlon`<br>`>running`<br>`>archery`<br>`>swimming`<br>`>rowing`<br>`>kayak`<br>`>surf`<br>`>roller` | Soccer / Football<br>Basketball<br>Baseball<br>Volleyball<br>Rugby<br>American football<br>Dodgeball<br>Ice hockey<br>Skiing<br>Skateboarding<br>Snowboarding<br>Tennis<br>Table tennis<br>Paddle<br>Squash<br>Badminton<br>Flying disc / Frisbee<br>Cycling<br>Formula 1<br>Rally<br>NASCAR<br>Moto GP<br>Motocross<br>Karting<br>Jet ski / PWC<br>Golf<br>Cricket<br>Boxing<br>Kickboxing<br>Wrestling<br>Sumo<br>Karate<br>Judo<br>Kendo<br>Taekwondo<br>Mixed Martial Arts / MMA<br>Decathlon<br>Running<br>Archery<br>Swimming<br>Rowing<br>Kayak<br>Surf<br>Roller skating |
-| `:notagame` | Not a game | `>educational`<br>`>drawing`<br>`>popcorn`<br>`>purikura`<br>`>redemption`<br>`>media`<br>`>magazine`<br>`>application`<br>`>test`<br>`>sdk`<br>`>slideshow`<br>`>sound` | Educational<br>Drawing<br>Popcorn<br>Photo stickers<br>Redemption<br>Media<br>Magazine<br>Application<br>Test<br>Software Development Kit<br>Picture slideshow<br>Only sound |
+| `:notagame` | Not a game | `>educational`<br>`>drawing`<br>`>popcorn`<br>`>purikura`<br>`>redemption`<br>`>media`<br>`>update`<br>`>magazine`<br>`>application`<br>`>test`<br>`>sdk`<br>`>slideshow`<br>`>sound` | Educational<br>Drawing<br>Popcorn<br>Photo stickers<br>Redemption<br>Media<br>Additional content update<br>Magazine<br>Application<br>Test<br>Software Development Kit<br>Picture slideshow<br>Only sound |
 
 </details>
 
@@ -231,7 +231,7 @@ Behavior summary:
 |-------------|-------------|----------|--------------------|
 | `:backup` | Back-up embeded system for saving progress | `>battery`<br>`>flashram`<br>`>feram`<br>`>eeprom` | Battery backed SRAM<br>Flash RAM<br>Ferroelectric RAM<br>EEPROM |
 | `:chip` | Enhancement chip | `>ram`<br>`>rtc`<br>`>svp`<br>`>mmc5`<br>`>dsp1`<br>`>dsp1a`<br>`>dsp1b`<br>`>dsp2`<br>`>dsp3`<br>`>dsp4`<br>`>sa1`<br>`>sdd1`<br>`>sfx1`<br>`>sfx2`<br>`>obc1`<br>`>vrc6`<br>`>vrc7`<br>`>n163`<br>`>fme7`<br>`>5a`<br>`>5b`<br>`>m50805`<br>`>7755`<br>`>7756`<br>`>cx4`<br>`>spc7110`<br>`>st010`<br>`>st011`<br>`>st018`<br>`>flashdacs` | Extra RAM<br>Real-Time Clock<br>SEGA Virtua Processor / SVP<br>Nintendo MMC5<br>Nintendo DSP-1<br>Nintendo DSP-1a<br>Nintendo DSP-1b<br>Nintendo DSP-2<br>Nintendo DSP-3<br>Nintendo DSP-4<br>Nintendo SA-1<br>Nintendo S-DD1<br>Nintendo Super FX GSU-1<br>Nintendo Super FX GSU-2<br>Nintendo OBC-1<br>Konami VRC VI<br>Konami VRC VII<br>NAMCO 163<br>Sunsoft FME-7<br>Sunsoft 5A<br>Sunsoft 5B<br>Mitsubishi M50805<br>NEC µPD7755C<br>NEC µPD7756C<br>CAPCOM CX4<br>Epson SPC7110<br>SETA ST010<br>SETA ST011<br>SETA ST018<br>Flash DACS (Debugging And Communication System |
-| `:slot` | Slot in cartridge | `>aaabattery`<br>`>rj11`<br>`>jcart`<br>`>lockon`<br>`>kogame`<br>`>gameboy`<br>`>gamelink`<br>`>smartmedia`<br>`>compactflash` | AAA battery<br>RJ-11 port<br>Codemasters J-Cart<br>SEGA Sonic & Knuckles Lock-On Technology<br>Sunsoft Kogame Cassette / 子ガメカセット<br>Nintendo GameBoy cartridge<br>Nintendo Tsūshin Cable port / 通信ケーブル / GameLink<br>Tokyo Electron SmartMedia Double Slot<br>SanDisk CompactFlash card |
+| `:slot` | Slot in cartridge | `>aaabattery`<br>`>rj11`<br>`>jcart`<br>`>lockon`<br>`>kogame`<br>`>gameboy`<br>`>gamelink`<br>`>smartmedia`<br>`>compactflash`<br>`>securedigital`<br>`>minijack` | AAA battery<br>RJ-11 port<br>Codemasters J-Cart<br>SEGA Sonic & Knuckles Lock-On Technology<br>Sunsoft Kogame Cassette / 子ガメカセット<br>Nintendo GameBoy cartridge<br>Nintendo Tsūshin Cable port / 通信ケーブル / GameLink<br>Tokyo Electron SmartMedia Double Slot<br>CompactFlash card / CF card<br>Secure Digital card / SD card<br>Minijack / Jack 3.5 mm |
 | `:vibration` | Vibration | `>rumble` | Shindō Cartridge / 振動カートリッジ / Includes Rumble Feature |
 | `:uvsensor` | Ultraviolet light sensor |  |  |
 | `:motion` | Motion sensor | `>accelerometer`<br>`>gyro`<br>`>tilt` | Accelerometer<br>Gyro sensor<br>Tilt sensor |
@@ -338,7 +338,7 @@ Behavior summary:
 | `:tate` | Vertical screen orientation | `>cw`<br>`>ccw` | Clockwise<br>Counter clockwise |
 | `:3d` | Game uses some kind of 3D effect | `>stereo`<br>`>anaglyph` | Stereoscopic 3D<br>Anaglyph 3D |
 | `:vr` | Virtual Reality |  |  |
-| `:software` | Software tool, engine, driver, codec, or somekind of middleware used | `>cinepak`<br>`>truemotion`<br>`>cybersound`<br>`>segasound`<br>`>sofdec`<br>`>adx`<br>`>gems`<br>`>krisalis`<br>`>musyx`<br>`>gax`<br>`>onp`<br>`>cuef` | SuperMatch Cinepak video codec<br>Duck TrueMotion audio/video codec<br>inVision Cybersound sound library<br>inVision SEGA Sound library<br>CRI Sofdek video codec<br>CRI ADX audio codec<br>SEGA G.E.M.S. sound tool<br>Krisalis sound driver<br>Factor 5 MusyX audio tools<br>Shin'en GAX sound engine<br>Inti Creates ONP 3D Engine<br>Inti Creates Cue-f Rasterizer |
+| `:software` | Software tool, engine, driver, codec, or somekind of middleware used | `>cinepak`<br>`>truemotion`<br>`>cybersound`<br>`>segasound`<br>`>sofdec`<br>`>adx`<br>`>gems`<br>`>krisalis`<br>`>blueroses`<br>`>musyx`<br>`>gax`<br>`>onp`<br>`>cuef` | SuperMatch Cinepak video codec<br>Duck TrueMotion audio/video codec<br>inVision Cybersound sound library<br>inVision SEGA Sound library<br>CRI Sofdek video codec<br>CRI ADX audio codec<br>SEGA G.E.M.S. sound tool<br>Krisalis sound driver<br>Raylight BlueRoses Technologies<br>Factor 5 MusyX audio tools<br>Shin'en GAX sound engine<br>Inti Creates ONP 3D Engine<br>Inti Creates Cue-f Rasterizer |
 | `:keyword` | Other specific game features | `>strip`<br>`>promo`<br>`>qsound`<br>`>dolby`<br>`>rs`<br>`>ubikey`<br>`>official`<br>`>endorsed`<br>`>brand` | Stripped girls as a stage clear reward<br>Promotional not-for-sale limited product<br>QSound support<br>Dolby Surround<br>Response Sound System / レスポンス サウンド システム / RS<br>Ubi Key<br>Official sports game<br>Endorsed by public figure<br>Endorsed by company or brand |
 
 </details>
@@ -381,7 +381,7 @@ Behavior summary:
 | `:ultimatehits` | Square-Enix Ultimate Hits / アルティメット ヒッツ |
 | `:ebikore` | Enterbrain EBColle Price / エビコレプライズ |
 | `:gamenokanzume` | Game no Kanzume Otokuyō / ゲームのかんづめ お徳用 |
-| `:okaidokuban` | KSG Okaidoku-ban / お買い得版 |
+| `:okaidokuban` | Okaidoku-ban / お買い得版 |
 | `:soundware` | Koei SoundWare audio CD |
 | `:playerschoice` | Players Choice / Million Seller |
 | `:classicserie` | Nintendo Classic Serie |
@@ -482,6 +482,7 @@ Behavior summary:
 | `:switchonline` | Nintendo Switch Online |  |  |
 | `:ereader` | Nintendo e-Reader |  |  |
 | `:animalcrossing` | Nintendo Dōbutsu no Mori+ / どうぶつの森+ / Animal Crossing |  |  |
+| `:pokemonbox` | Nintendo Pokémon Box: Ruby & Sapphire / ポケモンボックス Pokémon Box ルビー&サファイア |  |  |
 | `:supermario25` | Nintendo Super Mario Collection (Super Mario 25 Shūnen) / スーパーマリオコレクション スペシャルパック (スーパーマリオ25周年) / Super Mario All-Stars (25th Anniversary) |  |  |
 | `:capcomtown` | CAPCOM Town |  |  |
 | `:namcoanthology` | NAMCO Anthology | `>1`<br>`>2` | NAMCO Anthology 1<br>NAMCO Anthology 2 |
