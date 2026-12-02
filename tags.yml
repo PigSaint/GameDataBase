@@ -79,7 +79,7 @@ input:
       description: "Motion sensor"
 
 players:
-  description: "Players"
+  description: "Human players"
   subtag:
     "1":
       description: "Single player"
@@ -181,6 +181,7 @@ genre:
         j: "JRPG"
         s: "SRPG / Tactics RPG"
         dungeoncrawler: "Dungeon crawler"
+        roguelike: "Roguelike"
         mmo: "MMO / Massively Multiplayer Online"
     rhythm:
       description: "Rhythm"
@@ -281,6 +282,7 @@ genre:
         purikura: "Photo stickers"
         redemption: "Redemption"
         media: "Media"
+        update: "Additional content update"
         magazine: "Magazine"
         application: "Application"
         test: "Test"
@@ -596,7 +598,9 @@ embedded:
         gameboy: "Nintendo GameBoy cartridge"
         gamelink: "Nintendo Tsūshin Cable port / 通信ケーブル / GameLink"
         smartmedia: "Tokyo Electron SmartMedia Double Slot"
-        compactflash: "SanDisk CompactFlash card"
+        compactflash: "CompactFlash card / CF card"
+        securedigital: "Secure Digital card / SD card"
+        minijack: "Minijack / Jack 3.5 mm"
     vibration:
       description: "Vibration"
       children:
@@ -926,6 +930,7 @@ search:
         adx: "CRI ADX audio codec"
         gems: "SEGA G.E.M.S. sound tool"
         krisalis: "Krisalis sound driver"
+        blueroses: "Raylight BlueRoses Technologies"
         musyx: "Factor 5 MusyX audio tools"
         gax: "Shin'en GAX sound engine"
         onp: "Inti Creates ONP 3D Engine"
@@ -1005,7 +1010,7 @@ reboxed:
     gamenokanzume:
       description: "Game no Kanzume Otokuyō / ゲームのかんづめ お徳用"
     okaidokuban:
-      description: "KSG Okaidoku-ban / お買い得版"
+      description: "Okaidoku-ban / お買い得版"
     soundware:
       description: "Koei SoundWare audio CD"
     playerschoice:
@@ -1225,6 +1230,8 @@ rerelease:
       description: "Nintendo e-Reader"
     animalcrossing:
       description: "Nintendo Dōbutsu no Mori+ / どうぶつの森+ / Animal Crossing"
+    pokemonbox:
+      description: "Nintendo Pokémon Box: Ruby & Sapphire / ポケモンボックス Pokémon Box ルビー&サファイア"
     supermario25:
       description: "Nintendo Super Mario Collection (Super Mario 25 Shūnen) / スーパーマリオコレクション スペシャルパック (スーパーマリオ25周年) / Super Mario All-Stars (25th Anniversary)"
     capcomtown:
