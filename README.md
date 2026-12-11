@@ -388,7 +388,8 @@ Behavior summary:
 | `:kousenjuu` | Kōsenjū Series / 光線銃シリーズ |
 | `:comicclassics` | Comic Classics |
 | `:disneysclassic` | Disney's Classic Video Games |
-| `:snkbestcollection` | Best Collection |
+| `:snkbestcollection` | SNK Best Collection |
+| `:marvelousbest` | Marvelous Best Collecton: Meisaku Soft ga Special Price de Tōjō! / Best Collection 名作ソフトがスペシャル・プライズで登場! |
 | `:xeye` | JVC X'Eye |
 | `:limitedrun` | Limited Run |
 | `:famicombox` | Nintendo FamicomBox |
