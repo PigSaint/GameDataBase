@@ -1024,7 +1024,9 @@ reboxed:
     disneysclassic:
       description: "Disney's Classic Video Games"
     snkbestcollection:
-      description: "Best Collection"
+      description: "SNK Best Collection"
+    marvelousbest:
+      description: "Marvelous Best Collecton: Meisaku Soft ga Special Price de Tōjō! / Best Collection 名作ソフトがスペシャル・プライズで登場!"
     xeye:
       description: "JVC X'Eye"
     limitedrun:
