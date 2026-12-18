@@ -1002,7 +1002,7 @@ reboxed:
     kikangentei:
       description: "CAPCOM Best Price! Kikan Gentei / 期間限定"
     valueselection:
-      description: "NAMCO Value Selection / バリュー　セレクション"
+      description: "Value Selection / バリュー　セレクション"
     ultimatehits:
       description: "Square-Enix Ultimate Hits / アルティメット ヒッツ"
     ebikore:

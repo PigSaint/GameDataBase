@@ -377,7 +377,7 @@ Behavior summary:
 | `:banprestobest` | Banpresto Best |
 | `:bestprice` | Atlus Best Price / ベスト・プライス |
 | `:kikangentei` | CAPCOM Best Price! Kikan Gentei / 期間限定 |
-| `:valueselection` | NAMCO Value Selection / バリュー　セレクション |
+| `:valueselection` | Value Selection / バリュー　セレクション |
 | `:ultimatehits` | Square-Enix Ultimate Hits / アルティメット ヒッツ |
 | `:ebikore` | Enterbrain EBColle Price / エビコレプライズ |
 | `:gamenokanzume` | Game no Kanzume Otokuyō / ゲームのかんづめ お徳用 |
