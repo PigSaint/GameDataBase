@@ -933,8 +933,10 @@ search:
         blueroses: "Raylight BlueRoses Technologies"
         musyx: "Factor 5 MusyX audio tools"
         gax: "Shin'en GAX sound engine"
+        logik: "Logic State Logik Audio"
         onp: "Inti Creates ONP 3D Engine"
         cuef: "Inti Creates Cue-f Rasterizer"
+        x2: "Sen'nari X2 engine"
     keyword:
       description: "Other specific game features"
       children:
